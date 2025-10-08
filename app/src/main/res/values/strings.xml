@@ -15,6 +15,10 @@
     <string name="strAltura">Altura</string>
     <string name="strResultado">Resultado:</string>
 
+    <string name="strBtnCalcular">Calcular</string>
+    <string name="strBtnLimpiar">Limpiar</string>
+    <string name="strBtnRegresar">Regresar</string>
+
 
     <string-array name="operaciones">
         <item>Area</item>
