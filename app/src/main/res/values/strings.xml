@@ -1,3 +1,23 @@
 <resources>
     <string name="app_name">examenUnidad01</string>
+
+    <string name="user">lobatos</string>
+    <string name="paa">987</string>
+    <string name="nombre">Jose Lopez A</string>
+
+    <string name="strUsuario">Escribir el usuario</string>
+    <string name="strPass">Escribir Contraseña</string>
+    <string name="strFalta">Falta capturar datos</string>
+    <string name="strIncorrecto">Usuario o contraseña incorrectos</string>
+
+    <string name="tituloRect">Nombre Usuario :</string>
+    <string name="strBase">Base</string>
+    <string name="strAltura">Altura</string>
+    <string name="strResultado">Resultado:</string>
+
+
+    <string-array name="operaciones">
+        <item>Area</item>
+        <item>Perimetro</item>
+    </string-array>
 </resources>

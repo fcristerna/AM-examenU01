@@ -7,13 +7,66 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingBottom="10sp"
+        android:paddingTop="10sp"
+        android:paddingRight="15sp"
+        android:paddingLeft="15sp">
 
+
+        <EditText
+            android:id="@+id/txtUser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/strUsuario"
+            android:paddingTop="70sp"
+            android:paddingBottom="10sp">
+        </EditText>
+
+        <EditText
+            android:id="@+id/txtPass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Escribir contraseña"
+            android:inputType="number"
+            android:paddingBottom="20sp">
+        </EditText>
+
+        <ImageView
+            android:layout_width="130sp"
+            android:layout_height="130sp"
+            android:src="@mipmap/logo"
+            android:layout_gravity="center"
+            android:paddingBottom="20sp"
+            android:paddingTop="30sp"
+            android:contentDescription="@string/app_name">
+        </ImageView>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:layout_marginTop="16sp">
+
+            <Button
+                android:id="@+id/btnIngresa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="30sp"
+                android:text="Ingresar" >
+            </Button>
+
+            <Button
+                android:id="@+id/btnCerrar"
+                android:layout_width="match_parent"
+                android:layout_margin="30sp"
+                android:layout_height="wrap_content"
+                android:text="Cerrar" >
+            </Button>
+        </LinearLayout>
+    </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
