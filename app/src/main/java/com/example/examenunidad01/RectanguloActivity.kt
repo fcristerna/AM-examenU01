@@ -132,6 +132,7 @@ class RectanguloActivity : AppCompatActivity() {
             builder.show()
         })
 
+
     }
 
 }
