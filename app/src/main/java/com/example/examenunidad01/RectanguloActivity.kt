@@ -56,8 +56,9 @@ class RectanguloActivity : AppCompatActivity() {
         btnRegresar = findViewById(R.id.btnCerrar)
         spnOpciones = findViewById(R.id.spnOpciones)
 
+
         var nombre: String = intent.getStringExtra("nombre").toString()
-        txtNombre.text = nombre
+        txtNombre.text = "Nombre Usuario: " + nombre
 
         val items = resources.getStringArray(R.array.operaciones)
         val adapter = ArrayAdapter(this,android.R.layout.simple_list_item_1,items)
@@ -91,16 +92,16 @@ class RectanguloActivity : AppCompatActivity() {
                     ).show()
 
                 } else {
-                Rectangulo().base = txtBase.text.toString().toFloat()
-                Rectangulo().altura = txtAltura.text.toString().toFloat()
+                val rect = Rectangulo()
+                rect.base = txtBase.text.toString().toFloat()
+                rect.altura = txtAltura.text.toString().toFloat()
 
                 val resultado = when (pos) {
-                    0 -> Rectangulo().calculoArea()
-                    1 -> Rectangulo().calculoPerimetro()
+                    0 -> rect.calculoArea()
+                    1 -> rect.calculoPerimetro()
                     else -> 0.0f
                 }
-                txtResultado.setText(resultado.toString())
-
+                txtResultado.setText(getString(R.string.strResultado) + " " + resultado.toString())
             }
         })
 
@@ -108,7 +109,7 @@ class RectanguloActivity : AppCompatActivity() {
             txtAltura.setText("")
             txtBase.setText("")
             spnOpciones.setSelection(0)
-            txtResultado.setText("")
+            txtResultado.setText(getString(R.string.strResultado))
         })
 
         btnRegresar.setOnClickListener(View.OnClickListener{
