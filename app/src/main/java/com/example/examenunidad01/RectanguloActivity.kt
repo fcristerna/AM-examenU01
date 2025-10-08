@@ -96,6 +96,7 @@ class RectanguloActivity : AppCompatActivity() {
                 rect.base = txtBase.text.toString().toFloat()
                 rect.altura = txtAltura.text.toString().toFloat()
 
+
                 val resultado = when (pos) {
                     0 -> rect.calculoArea()
                     1 -> rect.calculoPerimetro()
